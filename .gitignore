@@ -1,0 +1,9 @@
+vertex_credentials.json
+.env
+.env.*
+.env.local
+node_modules/
+.DS_Store
+# Protect Vertex AI credentials & .env secrets from Git/GitHub
+vertex_credentials*.json
+!.env.example
