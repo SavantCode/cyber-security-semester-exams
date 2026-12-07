@@ -34,6 +34,8 @@ Write this summary box at the top of your exam answer to impress the examiner im
 
 *(Draw this clean vertical flow diagram in the exam)*
 
+![alt text](image.png)
+
 ```
        64-bit Plaintext Block                          64-bit Key (with 8 Parity Bits)
                  |                                                   |

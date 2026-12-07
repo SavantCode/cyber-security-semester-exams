@@ -1,5 +1,46 @@
 
 
+## [2.5.0] - 2025-05-15
+
+### Added
+- **Root Quick Revision Cheat Sheet (`Quick_Revision_Cheat_Sheet.md`)**:
+  - Created a comprehensive 15-minute exam-morning revision guide in the root folder covering all algorithm parameters (DES, 3DES, AES, RSA, Diffie-Hellman, DSS, ECC, MD5, SHA-1, SHA-256), classical & public-key numerical recipes (with solved 2019–2024 answers), block cipher mode formulas, Kerberos 6-step summary, IPsec/IKE/TLS tables, software vulnerability payloads & defenses, and firewall/IDS/intruder quick tables.
+- Linked `Quick_Revision_Cheat_Sheet.md` at the top of `README.md`.
+
+---
+
+## [2.4.0] - 2025-05-15
+
+### Added
+- **Module 3 Standalone Syllabus Topic Files (`Module_3/01_...` to `10_...`)**:
+  - Created 10 detailed, self-contained `.md` topic files covering Authentication Fundamentals & the 3 Classes of Message Authentication Functions, One-Way vs. Mutual Authentication & Reflection Attack, Password-Based vs. Certificate-Based Authentication (X.509 & PKI), Shared Secret vs. Asymmetric Authentication, Authentication & Key Agreement (AKA) + Centralized Authentication + Eavesdropping, Kerberos Authentication Protocol (4 Requirements, 3 Entities & 6-Step Ticket Exchange), IPsec Architecture (SA, SPI, SPD, SAD, AH & ESP Packet Format), IPsec Transport Mode vs. Tunnel Mode, Internet Key Exchange (IKE Phase 1 & Phase 2), and SSL/TLS Protocol Stack & 4-Phase Handshake.
+- **Module 3 Standalone Solved PYQ Files (`Module_3/PYQ/01_...` to `12_...` + `List_of_Questions.md`)**:
+  - Created `Module_3/PYQ/List_of_Questions.md` and 12 individual self-contained solved question files covering every Module 3 question from April 2024, April 2023, April 2022, April 2019, April 2018, and 2026 Predictions.
+- **Updated Master `README.md`**:
+  - Added full clickable navigation links to all 51 standalone topic files and 65 standalone solved PYQ files across `Module_1` through `Module_5`.
+
+---
+
+## [2.3.0] - 2025-05-15
+
+### Added
+- **Module 4 Standalone Syllabus Topic Files (`Module_4/01_...` to `10_...`)**:
+  - Created 10 detailed, self-contained topic `.md` files covering Software Vulnerabilities Overview & 6 Root Causes, Phishing Attacks (Meaning, Why Called Phishing, 7 Types, Warning Signs & Prevention), Buffer Overflow Vulnerability (Call Stack Layout, Stack Smashing & 4 Defenses), Format String Attack (Role of Call Stack & `%x`, `%s`, `%n` Attacks), Cross-Site Scripting (Stored, Reflected & DOM-Based XSS), SQL Injection (Real-Life Login Bypass, Tools `sqlmap`/Burp/Havij, Types & Prepared Statements), Email Security Services & Establishing Keys (PGP Web of Trust vs. S/MIME X.509 PKI), PGP & S/MIME Signing/Encryption Pipelines, Computer Viruses (4 Phases & Types) & Worms (**SQL Slammer Worm** Case Study), and Malware Taxonomy (Ransomware, Trojans, **Trap Doors / Backdoors**, Logic Bombs & Rootkits).
+- **Module 4 Standalone Solved PYQ Files (`Module_4/PYQ/01_...` to `12_...` + `List_of_Questions.md`)**:
+  - Updated `Module_4/Syllabus.md`, `Module_4/PYQ/Solved_PYQs_and_2026_Predictions.md`, and created `Module_4/PYQ/List_of_Questions.md` along with 12 self-contained solved exam question files covering every Module 4 question from April 2024, April 2023, April 2022, April 2019, April 2018, and 2026 Predictions.
+
+---
+
+## [2.2.0] - 2025-05-15
+
+### Added
+- **Module 5 Standalone Syllabus Topic Files (`Module_5/01_...` to `10_...`)**:
+  - Created 10 detailed, self-contained `.md` topic files covering URI vs. URL vs. URN & URL Attacks, HTTP Protocol & Its 5 Security Weaknesses (plus HTTPS), HTTP Cookies (`HttpOnly`, `Secure`, `SameSite`) & Web Cache Security, Web Security Problems vs. Internet Security Problems, Penetration Testing (Black/White/Grey-Box & All 5 Phases), Firewalls Functionality, 4 Design Principles & ACL Policies, All 4 Types of Firewalls (Packet Filter, Stateful, Circuit-Level, Application-Level Gateway), Deep-Dive Comparison of Filter-Based vs. Proxy-Based Firewalls, Encrypted VPN Tunnels & DMZ (Screened Subnet) Security Architecture, and Intrusion Detection Systems (IDS), 3 Classes of Intruders (Masquerader, Misfeasor, Clandestine User) & Honeypots.
+- **Module 5 Standalone Solved PYQ Files (`Module_5/PYQ/01_...` to `13_...` + `List_of_Questions.md`)**:
+  - Created `Module_5/PYQ/List_of_Questions.md` and 13 individual self-contained solved question files for every Module 5 university exam question from April 2024, April 2023, April 2022, April 2019, April 2018, and 2026 Predictions, and updated `Module_5/Syllabus.md` and `Module_5/PYQ/Solved_PYQs_and_2026_Predictions.md`.
+
+---
+
 ## [2.1.0] - 2025-05-15
 
 ### Added

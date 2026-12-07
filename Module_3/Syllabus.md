@@ -1,48 +1,37 @@
-# Module III — Syllabus: Authentication, Kerberos, IPsec, IKE, SSL & TLS
+# Module 3: Syllabus & Complete Topic Index
 
-**Subject:** Information and Cyber Security (`IT-801`)  
-**Module Number:** Module III
-
----
-
-## Official RGPV Syllabus Text
-
-> **Module III:**  
-> Authentication: One way Authentication, password based, certificate based, Mutual Authentication, shared secret based, Asymmetric based, Authentication and key agreement, centralized Authentication, eavesdropping, Kerberos, IP security overview:- security association & Encapsulating security payload, tunnel and transfer modes, internet key exchange protocol, Secure Socket Layer(SSL), Transport Layer Security (TLS).
+**Course Code**: IT-801 (Information and Cyber Security)  
+**University**: RGPV, Bhopal (B.Tech VIII Semester)  
+**Module Number**: Module 3  
+**Exam Weightage**: ~14 to 21 Marks
 
 ---
 
-## Detailed Topic & Sub-Topic Checklist
+## Official RGPV Syllabus for Module 3
 
-1. **Authentication Fundamentals**
-   - Definition of Entity Authentication vs. Message Authentication
-   - Classes of Message Authentication Functions (Message Encryption, MAC, Hash Function)
-2. **One-Way Authentication vs. Mutual Authentication**
-   - One-Way Authentication (only client or only server authenticates)
-   - Mutual (Two-Way) Authentication (both parties verify each other)
-   - Reflection Attack & Challenge-Response with Nonces
-3. **Authentication Methods**
-   - **Password-Based Authentication:** Cleartext, Hashed + Salted, Dictionary/Rainbow Table Attacks
-   - **Certificate-Based Authentication:** X.509 Digital Certificates, Certificate Authority (CA), PKI, Client-Side SSL Limitations
-   - **Shared Secret-Based (Symmetric) Authentication:** Challenge-Response using shared key $K_{AB}$
-   - **Asymmetric-Based Authentication:** Challenge-Response using Public/Private Key pairs
-4. **Authentication and Key Agreement (AKA), Centralized Authentication & Eavesdropping**
-   - Establishing fresh session keys during authentication
-   - Centralized Authentication (KDC, RADIUS, TACACS+, Kerberos)
-   - Eavesdropping & Man-in-the-Middle resistance
-5. **Kerberos Authentication Protocol**
-   - Why Kerberos is needed & the 4 Core Requirements defined by Kerberos
-   - 3 Key Entities: Authentication Server (AS), Ticket Granting Server (TGS), Application Server (V)
-   - 6-Step Kerberos Ticket Exchange Diagram
-6. **IP Security (IPsec) Overview & Architecture**
-   - Applications & Benefits of IPsec
-   - Security Association (SA), Security Parameter Index (SPI), SAD & SPD
-   - Authentication Header (AH) vs. Encapsulating Security Payload (ESP)
-   - **Two Modes of IPsec:** Transport (Transfer) Mode vs. Tunnel Mode
-7. **Internet Key Exchange (IKE) Protocol**
-   - Phase 1 (Main Mode / Aggressive Mode — ISAKMP SA) and Phase 2 (Quick Mode — IPsec SA)
-8. **Secure Socket Layer (SSL) & Transport Layer Security (TLS)**
-   - Why it is called Transport Layer Security
-   - SSL/TLS Protocol Stack (Record Protocol, Handshake Protocol, Change Cipher Spec, Alert Protocol)
-   - 4-Phase SSL/TLS Handshake Diagram
-   - Comparison: SSL vs. TLS
+> **Module III — Authentication, Kerberos, IPsec, IKE, SSL & TLS**:  
+> Authentication: One way Authentication, password based, certificate based, Mutual Authentication, shared secret based, Asymmetric based, Authentication and key agreement, centralized Authentication, eavesdropping, Kerberos, IP security overview:- security association & Encapsulating security payload, tunnel and transfer modes, internet key exchange protocol, Secure Socket Layer (SSL), Transport Layer Security (TLS).
+
+---
+
+## Module 3 — Individual Topic Files (Root Folder)
+
+Every single topic from the syllabus above has its own dedicated, self-contained exam study file in `Module_3/` with **Simple Definition, Easy Analogy, Neat ASCII Diagram, Step-by-Step Working, Comparison Tables, Advantages, Disadvantages, and Real-World Applications**:
+
+1. [`01_Authentication_Fundamentals_Entity_vs_Message_Authentication.md`](./01_Authentication_Fundamentals_Entity_vs_Message_Authentication.md) — Entity vs. Message Authentication, 4 Factors of Authentication, and the 3 Classes of Message Authentication Functions (Encryption, MAC, Hash Function).
+2. [`02_One_Way_vs_Mutual_Authentication_and_Reflection_Attack.md`](./02_One_Way_vs_Mutual_Authentication_and_Reflection_Attack.md) — One-Way Authentication vs. Mutual (Two-Way) Authentication, Challenge-Response with Nonces ($R_A, R_B$), and Reflection Attack & Fixes.
+3. [`03_Password_Based_and_Certificate_Based_Authentication_X509.md`](./03_Password_Based_and_Certificate_Based_Authentication_X509.md) — Cleartext vs. Salted Hashed Passwords, Dictionary & Rainbow Table Attacks, X.509 Digital Certificates, CA/PKI, and Why Client-Side SSL Certificates Are Not 100% Foolproof.
+4. [`04_Shared_Secret_Symmetric_and_Asymmetric_Authentication.md`](./04_Shared_Secret_Symmetric_and_Asymmetric_Authentication.md) — Symmetric Challenge-Response ($K_{AB}$), Needham-Schroeder Protocol, Asymmetric Challenge-Response (Signing & Decrypting Nonces), and Master Comparison Table.
+5. [`05_Authentication_and_Key_Agreement_Centralized_Auth_and_Eavesdropping.md`](./05_Authentication_and_Key_Agreement_Centralized_Auth_and_Eavesdropping.md) — Authentication and Key Agreement (AKA), Session Keys, Centralized Authentication (KDC, RADIUS, TACACS+, SSO), and Eavesdropping / Replay Defenses.
+6. [`06_Kerberos_Authentication_Protocol_Requirements_and_6_Step_Working.md`](./06_Kerberos_Authentication_Protocol_Requirements_and_6_Step_Working.md) — Why Kerberos is Needed, 4 Core Requirements of Kerberos, 3-Headed Architecture (AS, TGS, Server $V$), and Complete 6-Step Ticket Exchange Diagram.
+7. [`07_IPsec_Architecture_Security_Association_AH_and_ESP.md`](./07_IPsec_Architecture_Security_Association_AH_and_ESP.md) — IPsec Overview, Applications & Benefits, Security Association (SA, SPI, SAD, SPD), Authentication Header (AH), and Encapsulating Security Payload (ESP) Packet Format.
+8. [`08_IPsec_Transport_Transfer_Mode_vs_Tunnel_Mode.md`](./08_IPsec_Transport_Transfer_Mode_vs_Tunnel_Mode.md) — IPsec Transport (Transfer) Mode vs. Tunnel Mode, Packet Encapsulation Diagrams for AH and ESP, and 10-Point Comparison Table.
+9. [`09_Internet_Key_Exchange_IKE_Protocol_Phase1_and_Phase2.md`](./09_Internet_Key_Exchange_IKE_Protocol_Phase1_and_Phase2.md) — IKE Architecture (ISAKMP + Oakley + SKEME on UDP Port 500), IKE Phase 1 (Main Mode vs. Aggressive Mode), IKE Phase 2 (Quick Mode), and IKEv1 vs. IKEv2.
+10. [`10_SSL_and_TLS_Architecture_Handshake_Protocol_and_Comparison.md`](./10_SSL_and_TLS_Architecture_Handshake_Protocol_and_Comparison.md) — Why It Is Called Transport Layer Security, SSL/TLS Protocol Stack (Record, Handshake, Change Cipher Spec, Alert), 4-Phase Handshake Diagram, and SSL vs. TLS Comparison.
+
+---
+
+## Module 3 — Previous Year Questions Folder (`PYQ/`)
+
+- [`PYQ/List_of_Questions.md`](./PYQ/List_of_Questions.md) — Complete year-wise list of all RGPV questions from Module 3 (2018–2024 + 2026 Predictions).
+- **12 Individual Solved Question Files** inside `Module_3/PYQ/`, each containing the full question, exam year, module number, and a complete self-contained university exam answer.
